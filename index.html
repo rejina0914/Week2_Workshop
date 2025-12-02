@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio2_RejinaKarki</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="scroll-bar"></div>
+
+  <header id="hero">
+    <video autoplay loop muted id="video-background">
+      <source src="mov_bbb.mp4"  type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+
+    <div class="hero-overlay">
+      <nav class="navbar">
+        <span class="logo">My Portfolio</span>
+        <ul class="nav-links">
+          <li><a href="#About">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#Projects">Projects</a></li>
+          <li><a href="#Contact">Contact</a></li>
+        </ul>
+        <button class="menu-toggle" aria-expanded="false" aria-label="Toggle navigation" id="menu-button">
+          ☰
+        </button>
+      </nav>
+
+      <div class="hero-content">
+        <h1>Rejina Karki</h1>
+      </div>
+    </div>
+  </header>
+
+  <section id="About">
+    <h1>About Me</h1>
+    <p>
+      My name is Rejina Karki. I am 20 years old. I am currently pursuing my Bachelor's degree in BIT at Herald College. I am passionate about learning new things and have a deep understanding of topics I am interested in.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h1>My Skills</h1>
+    <div class="skills-container">
+      <div class="skill-box">Python</div>
+      <div class="skill-box">Git & Github</div>
+      <div class="skill-box">UI/UX Design</div>
+      <div class="skill-box">Java</div>
+      <div class="skill-box">React</div>
+    </div>
+  </section>
+
+
+  <section id="Projects">
+    <h1>My Projects</h1>
+    <div id="projects-container">
+      <div class="Project">
+        <img src="Zoo.png" alt="3D Zoo Project" />
+        <h3>3D Zoo</h3>
+        <p>
+          The virtual zoo is a 3D serious game that combines learning with fun and interaction. Players can explore a realistic zoo environment and click on animals to display facts and play sounds. This application is designed for entertainment and educational engagement.
+        </p>
+      </div>
+
+      <div class="Project">
+        <img src="Banking.png" alt="Banking System Project" />
+        <h3>Banking System</h3>
+        <p>
+          A simple banking system made in Java. Users can enter account numbers and amounts to perform basic operations such as deposit, withdrawal, fund transfer, and view all stored accounts through dedicated input fields and buttons.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="Contact">
+    <h1>Contact Me</h1>
+    <form id="contact-form">
+      <label for="name">Name:</label>
+      <input type="text" id="name" placeholder="Enter your name" />
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" placeholder="Enter your email" />
+
+      <label for="message">Message:</label>
+      <textarea id="message" placeholder="Enter your message"></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+    <div id="form-message"></div>
+  </section>
+
+  <footer>
+    <p>&copy; All rights reserved</p>
+    <p>Designed and developed by Rejina Karki</p>
+  </footer>
+
+  <script src="workshop.js"></script>
+</body>
+</html>
+
